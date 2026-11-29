@@ -1,0 +1,3 @@
+SUMAIYA AFRIN PORTFOLIO
+Extract this ZIP. Open index.html to preview. For GitHub Pages, create a public repository named YOURUSERNAME.github.io, upload all extracted files and assets at repository root, then Settings > Pages > Deploy from a branch > main > /(root) > Save. Check live URL before sharing.
+The concept samples are AI-assisted learning references, not past client work. Recreate and customise the concepts yourself before representing them as your own practical design work. Editable SVGs for two boards are in assets. The catalogue is an AI-assisted mockup only. Review public phone/email/photo/CV before publishing.
